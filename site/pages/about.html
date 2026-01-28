@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>À propos</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      .about-hero {
+        position: relative;
+        background: url("https://images.unsplash.com/photo-1610641018620-fd72f15b9eab?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.1.0")
+          no-repeat center center;
+        background-size: cover;
+        height: 100vh;
+        color: white;
+      }
+      .about-hero::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.6); /* opacité */
+      }
+      .about-content {
+        position: relative;
+        z-index: 1;
+      }
+    </style>
+  </head>
+  <body class="bg-dark text-light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black">
+      <div class="container-fluid">
+        <a class="navbar-brand text-danger fw-bold" href="../index.html"
+          >Bolides Luxe</a
+        >
+        <div class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="bolide.html">Catalogue</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="state.html">Statistiques</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Section À propos avec image en background -->
+    <section
+      class="about-hero d-flex align-items-center justify-content-center text-center"
+    >
+      <div class="about-content">
+        <h2 class="fw-bold">À propos</h2>
+        <p class="lead">
+          Ce site est dédié aux passionnés de bolides de luxe. Notre objectif
+          est de partager la beauté, la puissance et l’histoire des voitures les
+          plus prestigieuses au monde.
+        </p>
+        <p>
+          Que vous soyez amateur de vitesse, collectionneur ou simplement
+          curieux, vous trouverez ici un catalogue varié de modèles
+          emblématiques, des Ferrari aux Bugatti, en passant par les Mercedes
+          Classe G et les Jeep Wrangler.
+        </p>
+        <p>
+          Nous croyons que chaque bolide raconte une histoire : celle de
+          l’innovation, du design et de la passion automobile. Explorez,
+          découvrez et laissez‑vous inspirer.
+        </p>
+      </div>
+    </section>
+  </body>
+</html>

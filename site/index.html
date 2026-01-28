@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bolides de Luxe</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      .hero {
+        position: relative;
+        background: url("https://images.unsplash.com/photo-1559385072-5adb2c4fc83f?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.1.0")
+          no-repeat center center;
+        background-size: cover;
+        height: 100vh;
+        color: white;
+      }
+      .hero::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.6); /* opacité */
+      }
+      .hero-content {
+        position: relative;
+        z-index: 1;
+      }
+      .zoom-img {
+        transition: transform 0.3s;
+      }
+      .zoom-img:hover {
+        transform: scale(1.05);
+      }
+    </style>
+  </head>
+  <body class="bg-dark text-light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black">
+      <div class="container-fluid">
+        <a class="navbar-brand text-danger fw-bold" href="index.html"
+          >Bolides Luxe</a
+        >
+        <div class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="pages/bolide.html">Catalogue</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/about.html">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/state.html">Statistiques</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero avec background -->
+    <header
+      class="hero d-flex align-items-center justify-content-center text-center"
+    >
+      <div class="hero-content">
+        <h1 class="display-4 fw-bold text-danger">
+          Bienvenue dans l’univers des bolides
+        </h1>
+        <p class="lead">La vitesse, l’élégance, la perfection</p>
+      </div>
+    </header>
+    <main>
+      <div class="container py-5 text-center">
+        <h2>Explorez nos modèles exclusifs</h2>
+        <p>Découvrez les voitures les plus prestigieuses au monde.</p>
+        <a href="pages/bolide.html" class="btn btn-outline-light"
+          >Voir le catalogue</a
+        >
+      </div>
+
+      <!-- Galerie de 4 petites images -->
+      <div class="container my-5">
+        <div class="row text-center">
+          <div class="col-md-3 col-6 mb-3 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1762857362190-b2e70210b4d6?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="img-fluid rounded zoom-img"
+              alt="Ferrari"
+              style="height:200px; width:100%; object-fit:cover;"
+            />
+          </div>
+          <div class="col-md-3 col-6 mb-3 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1593219535889-7873a100874a?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="img-fluid rounded zoom-img"
+              alt="Lamborghini"
+              style="height:200px; width:100%; object-fit:cover;"
+            />
+          </div>
+          <div class="col-md-3 col-6 mb-3 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1627454819213-4b261f3c3b90?q=80&w=398&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="img-fluid rounded zoom-img"
+              alt="Bugatti"
+              style="height:200px; width:100%; object-fit:cover;"
+            />
+          </div>
+          <div class="col-md-3 col-6 mb-3 overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1722306928483-2f79fe4b6378?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="img-fluid rounded zoom-img"
+              alt="Porsche"
+              style="height:200px; width:100%; object-fit:cover;"
+            />
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-black text-center py-3">
+      <p>© 2026 Bolides Luxe</p>
+    </footer>
+  </body>
+</html>
